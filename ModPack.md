@@ -27,7 +27,7 @@ In `your_soap.json` replace name (soap) with your soap.
 ```
 Create in `(custom texture pack)/assets/bodyhygiene/models/block` 3 models of your soap according to the name of the blockstates soap.json, soap_1.json, soap_2.json.
 
-In `soap.json, soap_1.json, soap_2.json`.
+`soap.json, soap_1.json, soap_2.json`.
 ```
 {
   "parent": "bodyhygiene:block/soap/model/(soap, soap_1, soap_2)",
@@ -37,9 +37,9 @@ In `soap.json, soap_1.json, soap_2.json`.
   }
 }
 ```
-
 Create in `(custom texture pack)/assets/bodyhygiene/models/item` 1 model template with the name of your custom soap also replacing the name (soap).
 
+`soap.json`
 ```
 {
   "overrides": [
@@ -64,6 +64,5 @@ Create in `(custom texture pack)/assets/bodyhygiene/models/item` 1 model templat
   ]
 }
 ```
-
 
 
