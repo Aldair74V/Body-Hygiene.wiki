@@ -1,1 +1,1 @@
-Welcome to the Body-Hygiene wiki!
+Body Hygiene Wiki
