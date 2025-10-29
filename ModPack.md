@@ -1,5 +1,5 @@
 ### How to create a custom soap
-#### Step 1:
+#### > Step 1
 
 Create a texture pack in which it must contain all this content to give texture to your soap.
 `(custom texture pack)/assets/bodyhygiene/blockstates/(soap.json)`.
@@ -64,7 +64,9 @@ Create in `(custom texture pack)/assets/bodyhygiene/models/item` 1 model templat
   ]
 }
 ```
-#### Step 2:
+***
+
+#### > Step 2
 In `.minecraft/config/bodyhygiene/common.toml` you can disable the reset of the default soaps if it interferes with your soaps.
 
 Create in `.minecraft/config/bodyhygiene/soap/soap.json` your soap, the name you give to your JSON defines the ID of the item.
@@ -76,8 +78,9 @@ Create in `.minecraft/config/bodyhygiene/soap/soap.json` your soap, the name you
   "resistance": "0.1" // Here you can set the block's hardness value.
 }
 ```
+***
 
-#### Tip:
+#### > Tip
 It is possible to create a custom model if you wish.
 
 
